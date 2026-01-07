@@ -1,0 +1,45 @@
+.app {
+  min-height: 100vh;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: linear-gradient(180deg, #f9d5e5, #d5e8ff);
+}
+
+.piano {
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  gap: 10px;
+  max-width: 900px;
+  margin: 30px auto;
+}
+
+.piano-key {
+  height: 200px;
+  background: white;
+  border-radius: 12px;
+  border: 1px solid #ccc;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 10px;
+}
+
+.piano-key.active {
+  background: #cfe4ff;
+}
+
+.note {
+  font-weight: bold;
+}
+
+.kbd {
+  opacity: 0.7;
+  font-size: 14px;
+}
+
+.status {
+  margin-top: 20px;
+  font-size: 14px;
+}
